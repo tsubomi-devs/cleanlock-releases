@@ -9,7 +9,7 @@
 // Paddle の client-side token（live_…）。ページに載せて公開するもので、秘密ではない。
 // Profilink と同じ Paddle のアカウントで売るなら、Profilink の site/buy.js と同じ値。
 const PADDLE_TOKEN = "live_caa95e53994f8145b0400f7618d";
-// Cleanlock（98 円・買い切り）の価格 ID（pri_…）。Paddle で商品と価格を作ったら入れる。
+// Cleanlock（100 円・買い切り）の価格 ID（pri_…）。Paddle で商品と価格を作ったら入れる。
 // Cloudflare の Worker の PADDLE_PRICE_ID にも同じ値を入れる。
 const PADDLE_PRICE = "pri_01m81mny0030fystzckxwhf8p3";
 // ▲▲▲ 要設定 ▲▲▲
